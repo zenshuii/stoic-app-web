@@ -191,7 +191,7 @@ export function StoicAppPreview() {
               isDark ? 'text-[#A5A5A5]' : 'text-[#666666]'
             }`}
           >
-            <span>22:22</span>
+            <span>9:41</span>
             <div className="flex items-center gap-1.5">
               <Signal aria-hidden="true" size={13} strokeWidth={2.2} />
               <Wifi aria-hidden="true" size={13} strokeWidth={2.2} />
@@ -292,7 +292,7 @@ export function StoicAppPreview() {
                 isDark ? 'text-[#F5F5F5]' : 'text-[#333333]'
               }`}
             >
-              Today · 25th July
+              Today · Friday, 1st Jan
             </p>
             <p
               className={`mt-7 text-[0.61rem] font-medium uppercase tracking-[0.14em] ${
