@@ -149,9 +149,7 @@ export function StoicAppPreview() {
             onClick={() => setThemeMode('light')}
             aria-pressed={!isDark}
             className={`relative z-10 flex h-8 cursor-pointer items-center justify-center gap-1.5 rounded-full px-3 text-xs font-medium transition-colors duration-300 active:opacity-70 motion-reduce:transition-none focus:outline-none focus-visible:ring-2 focus-visible:ring-[#70BFBF] ${
-              !isDark
-                ? 'text-[#333333]'
-                : 'text-[#A5A5A5] hover:text-[#F5F5F5]'
+              !isDark ? 'text-[#333333]' : 'text-[#A5A5A5] hover:text-[#F5F5F5]'
             }`}
           >
             <Sun aria-hidden="true" size={14} />
@@ -162,9 +160,7 @@ export function StoicAppPreview() {
             onClick={() => setThemeMode('dark')}
             aria-pressed={isDark}
             className={`relative z-10 flex h-8 cursor-pointer items-center justify-center gap-1.5 rounded-full px-3 text-xs font-medium transition-colors duration-300 active:opacity-70 motion-reduce:transition-none focus:outline-none focus-visible:ring-2 focus-visible:ring-[#70BFBF] ${
-              isDark
-                ? 'text-[#F5F5F5]'
-                : 'text-[#A5A5A5] hover:text-[#F5F5F5]'
+              isDark ? 'text-[#F5F5F5]' : 'text-[#A5A5A5] hover:text-[#F5F5F5]'
             }`}
           >
             <Moon aria-hidden="true" size={14} />
@@ -191,7 +187,7 @@ export function StoicAppPreview() {
               isDark ? 'text-[#A5A5A5]' : 'text-[#666666]'
             }`}
           >
-            <span>22:22</span>
+            <span>9:41</span>
             <div className="flex items-center gap-1.5">
               <Signal aria-hidden="true" size={13} strokeWidth={2.2} />
               <Wifi aria-hidden="true" size={13} strokeWidth={2.2} />
@@ -292,7 +288,7 @@ export function StoicAppPreview() {
                 isDark ? 'text-[#F5F5F5]' : 'text-[#333333]'
               }`}
             >
-              Today · 25th July
+              Today · Friday, 1st January
             </p>
             <p
               className={`mt-7 text-[0.61rem] font-medium uppercase tracking-[0.14em] ${
